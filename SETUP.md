@@ -10,6 +10,8 @@ cd backend
 python3 -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
+cp .env.example .env
+# create insert OPENAI key in .env file
 uvicorn app.main:app --reload
 ```
 
@@ -17,6 +19,7 @@ uvicorn app.main:app --reload
 ```bash
 cd frontend
 npm install
+cp .env.example .env
 npm run dev
 ```
 
