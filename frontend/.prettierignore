@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+.next
+.nuxt
+.vuepress
+.cache
+.parcel-cache
+coverage
+.nyc_output
+*.log
+
